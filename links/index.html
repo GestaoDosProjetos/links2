@@ -4,22 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Junior Indica | Ofertas e links</title>
-<meta name="description" content="Ofertas dos produtos dos vídeos do Junior Indica no WhatsApp e no Telegram. Eu aviso quando o preço cair.">
-<meta name="theme-color" content="#06142a">
+<meta name="description" content="Ofertas de produtos para sua casa, escolhidas a dedo, no WhatsApp e no Telegram.">
+<meta name="theme-color" content="#08287f">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://juniorindica.com.br/links/">
 <meta property="og:title" content="Junior Indica | Ofertas e links">
-<meta property="og:description" content="Ofertas dos produtos dos vídeos do Junior Indica no WhatsApp e no Telegram. Eu aviso quando o preço cair.">
+<meta property="og:description" content="Ofertas de produtos para sua casa, escolhidas a dedo, no WhatsApp e no Telegram.">
 <meta property="og:image" content="https://juniorindica.com.br/assets/og.jpg">
 <link rel="canonical" href="https://juniorindica.com.br/links/">
 <link rel="icon" href="/favicon.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,700;0,800;0,900;1,900&display=swap" rel="stylesheet">
 <style>
   :root {
-    --fundo: #06142a;
+    --fundo: #020722;
     --fundo2: #0b2240;
     --cartao: rgba(255, 255, 255, 0.055);
     --borda: rgba(255, 255, 255, 0.1);
@@ -49,34 +49,7 @@
     position: relative;
   }
 
-  /* Capa: o estúdio do Júlio */
-  .capa {
-    position: relative; height: 190px; margin: 0 -16px;
-    background: url("/assets/capa.jpg") center 30% / cover no-repeat;
-  }
-  .capa::after {
-    content: ""; position: absolute; inset: 0 0 -2px 0;
-    background:
-      linear-gradient(180deg, rgba(6, 20, 42, 0.15) 0%, rgba(6, 20, 42, 0.6) 55%, var(--fundo) 92%, var(--fundo) 100%),
-      radial-gradient(120% 80% at 50% 0%, transparent 40%, rgba(6, 20, 42, 0.5) 100%);
-  }
-  .brilho {
-    position: absolute; left: 0; right: 0; top: 120px; height: 420px; margin: 0 auto; width: 100%; max-width: 420px;
-    background: radial-gradient(closest-side, rgba(30, 123, 255, 0.35), transparent);
-    pointer-events: none; z-index: 0;
-  }
-
-  .perfil { position: relative; z-index: 1; text-align: center; margin-top: -64px; }
-  .avatar {
-    width: 112px; height: 112px; border-radius: 50%; padding: 4px;
-    background: linear-gradient(135deg, var(--roxo2), var(--rosa));
-    box-shadow: 0 10px 40px rgba(30, 200, 255, 0.55);
-    display: inline-block;
-  }
-  .avatar img {
-    width: 100%; height: 100%; border-radius: 50%; display: block;
-    border: 3px solid var(--fundo); object-fit: cover;
-  }
+  .perfil { position: relative; z-index: 1; text-align: center; }
   h1 { font-size: 26px; font-weight: 800; margin-top: 12px; letter-spacing: 0.2px; }
   h1 .sobre { color: var(--roxo2); }
   .arroba { color: var(--suave); font-size: 14px; margin-top: 2px; }
@@ -181,9 +154,6 @@
     .zap { font-size: 16.5px; }
     .selos span { font-size: 11.5px; }
   }
-  @media (min-width: 520px) {
-    .capa { height: 230px; border-radius: 0 0 28px 28px; }
-  }
   @media (prefers-reduced-motion: reduce) {
     .zap::after { animation: none; }
     * { transition: none !important; }
@@ -192,64 +162,67 @@
   .ico.tt { background: #111; border: 1px solid rgba(255, 255, 255, 0.18); }
   .ico.vid { background: linear-gradient(135deg, var(--roxo), var(--roxo2)); }
 
-  /* identidade do Junior Indica */
-  h1, .ofertas h2, .etiqueta, .botao, .secao h3, .video .info strong { font-family: "Montserrat", "Segoe UI", system-ui, sans-serif; font-style: italic; }
-  h1 { font-weight: 900; letter-spacing: -0.3px; }
+  /* Identidade do Junior Indica: a mesma do banner (degradê azul, letra reta, cantos arredondados) */
+  body { background: radial-gradient(700px 640px at 50% 100px, #08287f 0%, #041348 48%, var(--fundo) 100%) no-repeat var(--fundo); }
+  h1, .frase, .ofertas h2, .etiqueta, .botao, .secao h3, .video .info strong, .item .txt strong { font-family: "Montserrat", "Segoe UI", system-ui, sans-serif; }
+  .topo { position: relative; height: 288px; margin: 0 -16px; }
+  .topo::before {
+    content: ""; position: absolute; left: 50%; top: -26px; width: 400px; height: 400px; margin-left: -200px;
+    background: radial-gradient(closest-side, rgba(24, 120, 255, 0.98), rgba(14, 92, 245, 0.5) 50%, transparent);
+  }
+  .topo .junior { position: absolute; left: 50%; top: 12px; width: 196px; height: auto; transform: translateX(-50%); -webkit-mask-image: linear-gradient(#000 64%, transparent 79%); mask-image: linear-gradient(#000 64%, transparent 79%); }
+  .topo .frase { position: absolute; left: 50%; bottom: 0; width: min(296px, 86%); height: auto; transform: translateX(-50%); filter: drop-shadow(0 10px 18px rgba(0, 4, 40, 0.5)); }
+  .perfil { margin-top: 14px; }
+  h1 { font-size: 23px; font-weight: 900; margin-top: 0; letter-spacing: -0.2px; }
+  h1 .sobre { color: #6cc0ff; }
+  .arroba { color: #c4deff; }
+  .bio { margin-top: 8px; color: #e2f1ff; text-wrap: balance; }
+
   .ofertas {
-    text-align: left; margin-top: 38px; padding: 30px 18px 18px; border-radius: 16px;
-    background:
-      repeating-linear-gradient(115deg, rgba(46, 150, 255, 0.07) 0 2px, transparent 2px 24px),
-      linear-gradient(180deg, rgba(12, 48, 130, 0.6), rgba(4, 14, 40, 0.92));
-    border: 1.5px solid rgba(46, 150, 255, 0.65);
-    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.04) inset, 0 0 36px rgba(30, 123, 255, 0.35), 0 18px 50px rgba(0, 20, 80, 0.5);
+    margin-top: 20px; padding: 18px 16px 20px; border-radius: 24px;
+    background: radial-gradient(130% 60% at 50% 0%, rgba(36, 126, 255, 0.5), transparent 75%), linear-gradient(180deg, #0a2f8f, #061a58);
+    border: 1.5px solid rgba(96, 170, 255, 0.75); box-shadow: 0 0 34px rgba(30, 123, 255, 0.3), 0 20px 44px rgba(0, 4, 40, 0.5);
   }
-  .etiqueta {
-    position: absolute; top: -17px; left: 16px; transform: skewX(-12deg);
-    font-size: 13px; font-weight: 900; letter-spacing: 1px; color: #fff; padding: 8px 16px; border-radius: 4px;
-    background: linear-gradient(90deg, #2e96ff, #0a5ae6); box-shadow: 0 6px 20px rgba(30, 123, 255, 0.55);
-  }
-  .ofertas h2 { font-size: 23px; font-weight: 900; text-transform: uppercase; line-height: 1.25; margin-top: 4px; }
-  .ofertas h2 em {
-    display: inline-block; margin-top: 4px; padding: 1px 10px 2px; transform: skewX(-10deg); border-radius: 3px;
-    background: linear-gradient(90deg, #1e7bff, #2e96ff); -webkit-background-clip: border-box; background-clip: border-box;
-    color: #fff; box-shadow: 0 4px 18px rgba(30, 123, 255, 0.5);
-  }
-  .ofertas p.promessa { color: #cfe3ff; }
-  .botao { font-weight: 800; border-radius: 12px; }
-  .zap { font-size: 18px; }
-  .tg { background: rgba(255, 255, 255, 0.04); border: 1.5px solid rgba(34, 158, 217, 0.7); }
-  .dica { text-align: center; }
-  .selos {
-    display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 18px; padding-top: 14px;
-    border-top: 1px solid rgba(46, 150, 255, 0.25);
-  }
-  .selos span { background: none; border: 0; padding: 0; white-space: normal; text-align: center; font-size: 12.5px; line-height: 1.3; color: #d9ebff; }
-  .selos span::before {
-    content: "✓"; display: grid; place-items: center; width: 28px; height: 28px; margin: 0 auto 6px; border-radius: 50%;
-    background: rgba(30, 123, 255, 0.22); border: 1px solid rgba(46, 150, 255, 0.7); color: #6cc0ff; font-size: 14px;
-  }
-  .secao h3 { font-weight: 900; color: #7fb8ff; }
-  .video { border: 1.5px solid rgba(46, 150, 255, 0.45); }
+  .etiqueta { color: #1b0f00; background: linear-gradient(180deg, #ffe600, #ffb800); font-size: 12.5px; font-weight: 900; letter-spacing: 0.5px; padding: 7px 14px; }
+  .ofertas h2 { font-size: 26px; font-weight: 900; font-style: italic; line-height: 1.15; letter-spacing: -0.4px; margin-top: 13px; }
+  .ofertas h2 em { display: block; font-style: italic; background: linear-gradient(180deg, #ffe600, #ffab00); -webkit-background-clip: text; background-clip: text; padding-bottom: 3px; }
+  .ofertas p.promessa { color: #fff; font-size: 15.5px; line-height: 1.45; margin-top: 13px; text-wrap: balance; }
+  .botao { font-weight: 800; border-radius: 16px; }
+  .zap { font-size: 16px; gap: 10px; padding: 14px 8px; min-height: 66px; }
+  .tg { font-size: 15.5px; min-height: 56px; background: rgba(34, 158, 217, 0.24); border: 1.5px solid rgba(92, 200, 255, 0.65); }
+  .tg svg { fill: #5cc8ff; }
+  .dica { color: #d3e5ff; font-size: 14px; text-wrap: balance; }
+  .selos span { background: rgba(70, 150, 255, 0.18); border-color: rgba(140, 190, 255, 0.35); color: #fff; }
+
+  .secao h3 { font-weight: 800; font-size: 17px; letter-spacing: -0.1px; text-transform: none; color: #fff; }
+  .video, .item { background: rgba(46, 130, 255, 0.13); border: 1px solid rgba(140, 190, 255, 0.24); }
+  .item:hover { background: rgba(46, 130, 255, 0.24); }
+  .video .play.yt { top: 76%; background: rgba(255, 0, 51, 0.94); }  /* embaixo, para não cobrir o rosto */
   .video .info strong { font-weight: 800; }
-  .video .play.yt { background: rgba(255, 0, 51, 0.92); box-shadow: 0 6px 24px rgba(0, 0, 0, 0.45); }  /* o mesmo botão do IlustraTop, no centro */
+  .item .txt strong { font-size: 15px; font-weight: 800; }
+  footer { color: rgba(188, 214, 247, 0.8); }
+  @media (max-width: 350px) {
+    .zap { font-size: 14px; } .tg { font-size: 14px; } .ofertas h2 { font-size: 22px; }
+  }
 </style>
 </head>
 <body>
 <div class="pagina">
-  <div class="capa" role="img" aria-label="Cenário do canal"></div>
-  <div class="brilho"></div>
+  <div class="topo">
+    <img class="junior" src="/assets/junior.webp" alt="Junior, do Junior Indica" width="648" height="1077">
+    <img class="frase" src="/assets/compre-certo.webp" alt="Compre certo!" width="697" height="275">
+  </div>
 
   <header class="perfil">
-    <span class="avatar"><img src="/assets/avatar.jpg" alt="Junior, do Junior Indica" width="104" height="104"></span>
     <h1>Junior <span class="sobre">Indica</span></h1>
     <p class="arroba">@canaljuniorindica no YouTube</p>
-    <p class="bio">Comparo produtos para sua casa e mostro o que os compradores dizem.</p>
+    <p class="bio">Comparo os produtos para você comprar certo, sem gastar à toa.</p>
   </header>
 
   <section class="ofertas" aria-labelledby="t-ofertas">
-    <span class="etiqueta">🔔 Aviso de preço baixo</span>
-    <h2 id="t-ofertas">Preço baixou? <em>Eu te aviso</em></h2>
-    <p class="promessa">Ofertas boas de produtos pra casa, com o aviso na hora em que o preço cai. Nada de spam.</p>
+    <span class="etiqueta">🔥 Grupo de ofertas</span>
+    <h2 id="t-ofertas">Ofertas de produtos <em>para sua casa</em></h2>
+    <p class="promessa">Eu aviso quando aparece uma oferta boa de verdade, sem enxurrada de promoção.</p>
 
     <a class="botao zap" href="/whatsapp/">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.6-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s1 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4.1 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.3Z"/></svg>
@@ -259,25 +232,25 @@
 
     <a class="botao tg" href="/telegram/">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.4 3.6 2.9 10.8c-1.3.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.4l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.9-1.4-1.6ZM9.6 15l-.4 3.4-1.4-4.6 10.6-6.7c.5-.3.9-.1.6.2L9.6 15Z"/></svg>
-      Ou receba pelo Telegram
+      Prefiro o Telegram
     </a>
 
     <div class="selos">
-      <span>100% grátis</span>
-      <span>Sem spam</span>
-      <span>Sai com 1 toque</span>
+      <span>Grátis</span>
+      <span>Ofertas escolhidas a dedo</span>
+      <span>Saia quando quiser</span>
     </div>
   </section>
 
   <section class="secao" aria-labelledby="t-youtube">
-    <h3 id="t-youtube">Últimos vídeos</h3>
+    <h3 id="t-youtube">Vídeos mais recentes</h3>
     <div class="lista">
       <a class="video" href="https://www.youtube.com/@canaljuniorindica/videos">
         <div class="thumb">
-          <img src="/assets/videos.jpg" alt="" width="640" height="360" loading="lazy">
+          <img src="/assets/videos.jpg" alt="" width="960" height="540" loading="lazy">
           <span class="play yt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
         </div>
-        <div class="info"><strong>Assistir aos vídeos do canal</strong><span>Listas e comparações pra sua casa, com os links na descrição</span></div>
+        <div class="info"><strong>Assistir aos vídeos do canal</strong><span>Listas e comparações para sua casa, com os links na descrição</span></div>
       </a>
       <a class="item" href="https://www.youtube.com/@canaljuniorindica?sub_confirmation=1">
         <span class="ico yt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.8 15V9l5.8 3-5.8 3Z"/></svg></span>
